@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 정적 블로그 (Astro 5 + TypeScript). `main` = 운영 사이트(https://tavqen.fyi/).
 
